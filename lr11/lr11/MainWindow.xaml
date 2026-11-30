@@ -1,0 +1,26 @@
+﻿<Window x:Class="lr11.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lr11"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="300">
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Упр.1 Отображение данных в КомбоБоксе" HorizontalAlignment="Center"/>
+            <ComboBox IsEditable="True" Text="Выберите телефон" IsReadOnly="True" Margin="10">
+                <ComboBox.Items>
+                    <ComboBoxItem>iPhone 6S Plus</ComboBoxItem>
+                    <ComboBoxItem>Nexus 6P</ComboBoxItem>
+                    <ComboBoxItem>Galaxy S7 Edge</ComboBoxItem>
+                </ComboBox.Items>
+            </ComboBox>
+            <TextBlock Text="Упр.2 Привязка данных к спискам через код" HorizontalAlignment="Center"/>
+            <ListBox x:Name="phonesList" Height="22" Margin="10"/>
+            <TextBlock Text="Упр.3 Добавление нового элемента через ObservableCollection" TextWrapping="Wrap" HorizontalAlignment="Center"/>
+            <TextBox x:Name="phoneTextBox" Height="22" Margin="10"/>
+            <Button Click="Button_Click" Height="22" Margin="10" Content="Добавить в список"/>
+        </StackPanel>
+    </Grid>
+</Window>

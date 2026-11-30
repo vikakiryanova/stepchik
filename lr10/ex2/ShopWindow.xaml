@@ -1,0 +1,22 @@
+﻿<Window x:Class="ex2.ShopWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Магазин" Height="350" Width="300"
+        WindowStartupLocation="CenterScreen"
+        Loaded="Window_Loaded">
+    <Grid>
+        <StackPanel Orientation="Vertical" Margin="20" HorizontalAlignment="Center">
+            <TextBlock Text="Кол-во монет:" HorizontalAlignment="Center" FontSize="15"/>
+            <TextBlock Text="{Binding Path=Coins}" HorizontalAlignment="Center" FontSize="18"  Margin="0,0,0,15"/>
+            <Button Content="{Binding Path=PricePerClick}" ContentStringFormat="Купить улучшение клика за {0}" 
+                    Width="230" Height="40" FontSize="14" Click="Button_Click" Margin="0,5"/>
+            <TextBlock Text="{Binding Path=CoinsPerClick, StringFormat='Сейчас за 1 клик: +{0}'}" HorizontalAlignment="Center" Margin="0,0,0,15"/>
+            <Button Content="{Binding Path=PricePerSec}" ContentStringFormat="Купить авто-клик за {0}" 
+                    Width="230" Height="40" FontSize="14" Click="Button_Auto_Click" Margin="0,5"/>
+
+            <TextBlock Text="{Binding Path=CoinsPerSec, StringFormat='Сейчас за 1 сек: +{0}'}" HorizontalAlignment="Center" Margin="0,0,0,15"/>
+
+            <Button Content="Назад" Width="100" Height="30" Click="Back_Click" Margin="0,10"/>
+        </StackPanel>
+    </Grid>
+</Window>

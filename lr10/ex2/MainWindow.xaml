@@ -1,0 +1,14 @@
+﻿<Window x:Class="ex2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:ex2"
+        Title="Кликер" Height="350" Width="400">
+    <Grid>
+        <StackPanel Orientation="Vertical" Margin="20" HorizontalAlignment="Center">
+            <TextBlock Text="Кол-во монет:" HorizontalAlignment="Center" FontSize="18"/>
+            <TextBlock Text="{Binding Path=Coins}" HorizontalAlignment="Center" FontSize="24" Margin="0,5,0,10"/>
+            <Button Content="Кликни" Width="120" Height="40" FontSize="18" Margin="0,30" Click="Button_Click"/>
+            <Button Content="Магазин улучшений" Width="150" Height="30" FontSize="14" Click="Button_Shop_Click" Margin="0,50" />
+        </StackPanel>
+    </Grid>
+</Window>
