@@ -23,6 +23,8 @@ namespace lr12
         public MainWindow()
         {
             InitializeComponent();
+            FileDirectoryCollection collection = new FileDirectoryCollection("./", Dispatcher);
+            this.DataContext = collection;
         }
     }
 }
