@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace lr14
+namespace samEx
 {
     /// <summary>
     /// Interaction logic for App.xaml

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace lr14.Properties
+namespace samEx.Properties
 {
 
 
