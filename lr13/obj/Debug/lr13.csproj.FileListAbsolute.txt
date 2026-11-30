@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\web-projects\stepchik\lr13\bin\Debug\lr13.exe.config
+C:\Users\User\Desktop\web-projects\stepchik\lr13\bin\Debug\lr13.exe
+C:\Users\User\Desktop\web-projects\stepchik\lr13\bin\Debug\lr13.pdb
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\App.g.cs
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13_MarkupCompile.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13_MarkupCompile.lref
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.g.resources
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.Properties.Resources.resources
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.csproj.GenerateResource.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.exe
+C:\Users\User\Desktop\web-projects\stepchik\lr13\obj\Debug\lr13.pdb
