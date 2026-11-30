@@ -8,7 +8,7 @@ using System.Windows.Shapes;
 
 namespace lr12
 {
-    internal class FileDirectoryCollection : ICollection<T>
+    internal class FileDirectoryCollection : 
     {
         private string Path;
         DirectoryInfo info;
