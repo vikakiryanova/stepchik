@@ -7,6 +7,21 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="250" Width="300">
     <Grid>
-        <Button x:Name="myButton" Content="Hello"/>
+        <Button Content="123" Background="LightCoral">
+            <Button.Template>
+                <ControlTemplate>
+                    <Border BorderThickness="4" BorderBrush="Red" 
+                            Background="{TemplateBinding Background}">
+                        <AdornerDecorator >
+                            <ContentPresenter  Content="{Binding Path=Content, 
+                            RelativeSource={RelativeSource FindAncestor,
+                            AncestorType={x:Type Button}}}" VerticalAlignment="Center"
+                            HorizontalAlignment="Center" >
+                            </ContentPresenter>
+                        </AdornerDecorator>
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
     </Grid>
 </Window>
