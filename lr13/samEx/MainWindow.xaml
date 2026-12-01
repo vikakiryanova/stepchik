@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="300" Width="600">
     <Grid>
-        <ScrollViewer>
+        <ScrollViewer HorizontalScrollBarVisibility="Visible">
             <StackPanel>
                 <Image Source="/images/logo.jpg" Height="200"/>
                 <Button Content="Выбрать изображение для просмотра" Click="Button_Click"/>

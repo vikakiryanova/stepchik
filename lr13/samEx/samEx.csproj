@@ -98,10 +98,10 @@
     <Resource Include="images\img1.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="images\img2.jpg" />
+    <Resource Include="images\logo.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="images\logo.jpg" />
+    <Resource Include="images\img2.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
