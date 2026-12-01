@@ -1,0 +1,32 @@
+﻿<Page x:Class="LR6.SamPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:local="clr-namespace:LR6"
+      mc:Ignorable="d"
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="SamPage">
+    <Grid ShowGridLines="True" Background="White">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Orientation="Vertical" Grid.Row="1">
+            <Border BorderBrush="Black" BorderThickness="0,0,1,1">
+                <Button Content="Кнопка 'Нажми'" Height="30" Click="Button_Click_Back"/>
+            </Border>
+
+            <Border BorderBrush="Black" BorderThickness="0,0,1,1">
+                <Button Content="TextBox" Height="30" Click="Button_Click_TextBox"/>
+            </Border>
+
+            <Border BorderBrush="Black" BorderThickness="0,0,1,1">
+                <Button Content="Страница" Height="30" Click="Button_Click_Page"/>
+            </Border>
+        </StackPanel>
+        <Frame Grid.Column="1" x:Name="SamFrame" 
+               NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Page>
