@@ -25,6 +25,7 @@ namespace lr12
             fsw.Created += Fsw_Created;
             fsw.Deleted += Fsw_Deleted;
             fsw.Renamed += Fsw_Renamed;
+            fsw.Changed += Fsw_Changed;
             fsw.EnableRaisingEvents = true;
         }
 
@@ -52,6 +53,10 @@ namespace lr12
         }
 
         private void Fsw_Renamed(object sender, RenamedEventArgs e)
+        {
+            ResetCollection();
+        }
+        private void Fsw_Changed(object sender, FileSystemEventArgs e)
         {
             ResetCollection();
         }
