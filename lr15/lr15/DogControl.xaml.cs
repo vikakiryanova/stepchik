@@ -24,7 +24,6 @@ namespace lr15
         public static readonly DependencyProperty DogNameProperty;
         public static readonly DependencyProperty BreedProperty;
         public static readonly DependencyProperty ImageProperty;
-
         public static readonly DependencyProperty DescriptionProperty;
         static DogControl()
         {
@@ -42,8 +41,7 @@ namespace lr15
                 "Breed", typeof(string), typeof(DogControl),
                 new FrameworkPropertyMetadata(string.Empty, FrameworkPropertyMetadataOptions.AffectsRender));
 
-            ImageProperty =
-                        DependencyProperty.Register(
+            ImageProperty = DependencyProperty.Register(
                             "Image",
                             typeof(ImageSource),
                             typeof(DogControl),
