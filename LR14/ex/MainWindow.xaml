@@ -28,11 +28,10 @@
                                     <Label Grid.Column="0" Content="{Binding LastName}" FontSize="17"/>
                                 </StackPanel>
                                 <TextBlock Text="{Binding ShortInfo}"/>
-                                <ListBox ItemsSource="{Binding ActiveTariffs}" Margin="0,3,0,0" Background="Transparent" BorderThickness="0">
+                                <ListBox ItemsSource="{Binding ActiveTariffs}" Margin="0,3,0,0" Background="Ivory" >
                                     <ListBox.ItemTemplate>
                                         <DataTemplate>
-                                            <Border Background="{Binding DataContext.PreferredColor, 
-                                                RelativeSource={RelativeSource AncestorType=ListBox, AncestorLevel=2}}" 
+                                            <Border Background="Moccasin" 
                                                     CornerRadius="5"  >
                                                 <TextBlock Text="{Binding}" FontSize="12" />
                                             </Border>
