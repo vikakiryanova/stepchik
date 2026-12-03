@@ -24,5 +24,14 @@ namespace lr16
         {
             InitializeComponent();
         }
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            Random random = new Random();
+            byte r = (byte)random.Next(0, 256);
+            byte g = (byte)random.Next(0, 256);
+            byte b = (byte)random.Next(0, 256);
+            var grid = (Grid)this.Content;
+            grid.Background = new SolidColorBrush(Color.FromRgb(r, g, b));
+        }
     }
 }

@@ -5,22 +5,72 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:lr16"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-
-        <Window.Resources>
-            <Style x:Key="PinkStyle">
-                <Setter Property="Control.Margin" Value="5"/>
+        Title="MainWindow" Height="350" Width="360">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Control.Margin" Value="15"/>
+            <Setter Property="Control.FontSize" Value="15"/>
+            <Setter Property="Control.Background" Value="#643769" />
+            <Setter Property="Control.Foreground" Value="Pink" />
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="Control.Margin" Value="5"/>
                 <Setter Property="Control.Padding" Value="10"/>
                 <Setter Property="Control.FontSize" Value="16"/>
                 <Setter Property="Control.Background" Value="Pink" />
                 <Setter Property="Control.Foreground" Value="#643769" />
-            </Style>
-        </Window.Resources>
-        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center"
-                    Style="{StaticResource PinkStyle}">
-        <TextBlock Text="Регистрация" FontSize="20" Margin="0,0,0,10"/>
-        <Button Content="Button 1" Click="Button_Click" Style="StaticResourse PinkStyle"/>
-            <Button Content="Button 2" Click="Button_Click"/>
-            <Button Content="Button 3" Click="Button_Click"/>
+            <Setter Property="TextAlignment" Value="Left"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Style.Setters>
+                <Setter Property="Control.FontSize" Value="14"/>
+                <Setter Property="Control.Background" Value="Pink" />
+                <Setter Property="Control.Foreground" Value="#643769" />
+                <Setter Property="Width" Value="180"/>
+            </Style.Setters>
+            <Style.Triggers>
+                <Trigger Property="IsFocused" Value="True">
+                    <Setter Property="FontSize" Value="14" />
+                    <Setter Property="Foreground" Value="Green" />
+                </Trigger>
+                <MultiTrigger>
+                    <MultiTrigger.Conditions>
+                        <Condition Property="IsFocused" Value="True"/>
+                        <Condition Property="IsMouseOver" Value="True"/>
+                    </MultiTrigger.Conditions>
+                    <MultiTrigger.Setters>
+                        <Setter Property="Control.Foreground" Value="Blue" />
+                    </MultiTrigger.Setters>
+                </MultiTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="ClickButtons" TargetType="Button">
+            <Setter Property="Control.FontSize" Value="14"/>
+            <Setter Property="Control.Background" Value="#749347" />
+            <Setter Property="Control.Height" Value="30"/>
+            <Setter Property="Control.Width" Value="100"/>
+            <Setter Property="Control.Margin" Value="8"/>
+            <EventSetter Event="Button.Click" Handler="Button_Click"/>
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <StackPanel>
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" >
+                <TextBlock Text="Регистрация" FontSize="20" TextAlignment="Center" FontStyle="Oblique" />
+                <TextBlock Text="Фамилия"/>
+                <TextBox Text="Иванов"/>
+                <TextBlock Text="Имя"/>
+                <TextBox Text="Иван"/>
+                <TextBlock Text="Отчество"/>
+                <TextBox Text="Иванович"/>
+                <Button Content="Зарегистрироваться" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Поменять фон" Style="{StaticResource ClickButtons}"/>
+                <Button Content="Поменять фон" Style="{StaticResource ClickButtons}"/>
+                <Button Content="Поменять фон" Style="{StaticResource ClickButtons}"/>
+            </StackPanel>
         </StackPanel>
+       
+    </Grid>
 </Window>
