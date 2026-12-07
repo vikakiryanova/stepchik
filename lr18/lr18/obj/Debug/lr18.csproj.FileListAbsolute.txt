@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\bin\Debug\lr18.exe.config
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\bin\Debug\lr18.exe
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\bin\Debug\lr18.pdb
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\App.g.cs
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18_MarkupCompile.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18_MarkupCompile.lref
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.g.resources
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.Properties.Resources.resources
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.csproj.GenerateResource.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.exe
+C:\Users\User\Desktop\web-projects\stepchik\lr18\lr18\obj\Debug\lr18.pdb

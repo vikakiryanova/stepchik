@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ex2/ex2.csproj" />
+  <Project Path="lr18/lr18.csproj" />
+  <Project Path="samEx/samEx.csproj" />
+</Solution>
