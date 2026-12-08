@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="ex2/ex2.csproj" />
-  <Project Path="lr19/lr19.csproj" />
+  <Project Path="ex2/ex2.csproj" Id="a3064aad-1a8c-455d-a92b-7f57421a2924" />
+  <Project Path="lr19/lr19.csproj" Id="b99fb192-9d11-4f1a-9c65-d39b07e92540" />
 </Solution>
