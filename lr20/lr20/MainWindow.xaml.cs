@@ -30,7 +30,13 @@ namespace lr20
             if (e.Data.GetDataPresent(DataFormats.FileDrop))
             {
                 string[] files = (string[])e.Data.GetData(DataFormats.FileDrop);
-                DataContext = files[0];
+                string str = "";
+                foreach (string file in files)
+                {
+                    str += file + "\n";
+                }
+
+                DataContext = str;
             }
         }
     }

@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="ex2/ex2.csproj" />
-  <Project Path="lr20/lr20.csproj" />
-  <Project Path="samEx/samEx.csproj" />
+  <Project Path="ex2/ex2.csproj" Id="36f74463-48d0-49a7-b331-660e5471ff8b" />
+  <Project Path="lr20/lr20.csproj" Id="9fe6c34f-bec8-4e34-86e2-5be69f7a3057" />
+  <Project Path="samEx/samEx.csproj" Id="8ca45767-9cab-470f-b95f-55a30bdb100a" />
 </Solution>
