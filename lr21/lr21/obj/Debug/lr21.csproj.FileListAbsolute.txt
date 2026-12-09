@@ -1,0 +1,16 @@
+C:\Users\вика\Desktop\stepchik\lr21\lr21\bin\Debug\lr21.exe.config
+C:\Users\вика\Desktop\stepchik\lr21\lr21\bin\Debug\lr21.exe
+C:\Users\вика\Desktop\stepchik\lr21\lr21\bin\Debug\lr21.pdb
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.csproj.AssemblyReference.cache
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\MainWindow.g.cs
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\App.g.cs
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21_MarkupCompile.cache
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21_MarkupCompile.lref
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\MainWindow.baml
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.g.resources
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.Properties.Resources.resources
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.csproj.GenerateResource.cache
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.csproj.CoreCompileInputs.cache
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.exe
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.pdb
+C:\Users\вика\Desktop\stepchik\lr21\lr21\obj\Debug\lr21.exe.config
