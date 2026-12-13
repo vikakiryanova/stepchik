@@ -6,12 +6,20 @@
         xmlns:local="clr-namespace:lr21"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        <StackPanel Orientation="Horizontal">
-            <Button Content="Открыть файл" Width="100" Height="30" Click="Open_Click" Margin="20" VerticalAlignment="Top"/>
-            <Button Content="Пересохранить " Width="100" Height="30" Click="Save_Click" Margin="20" VerticalAlignment="Top"/>
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
 
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="Открыть .txt / .csv" Width="150" Height="30" Margin="0,0,5,5" Click="OpenTxt_Click"/>
+            <Button Content="Сохранить в .xml" Width="150" Height="30" Margin="0,0,5,5" Click="SaveXml_Click"/>
+            <Button Content="Открыть .xml" Width="150" Height="30" Margin="0,0,5,5" Click="OpenXml_Click"/>
+            <Button Content="Сохранить в .txt / .csv" Width="150" Height="30" Margin="0,0,0,5" Click="SaveTxt_Click"/>
         </StackPanel>
-        <TextBlock Text="{Binding}" FontSize="16" ScrollViewer.VerticalScrollBarVisibility="Visible" ScrollViewer.CanContentScroll="True" Margin="20,70,20,20" VerticalAlignment="Top" Height="350"/>
+
+        <TextBox Grid.Row="1" x:Name="MainTextBox" AcceptsReturn="True" TextWrapping="Wrap" 
+                 VerticalScrollBarVisibility="Auto" FontFamily="Consolas" FontSize="14"/>
     </Grid>
 </Window>
